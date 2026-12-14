@@ -4,7 +4,7 @@ Update the current website hero section and replace the existing decorative pain
 
 
 
-PROBLEM TITLE:
+PROBLEM TITLE: 
 
 "The Paralyzed Relief Supply Chain"
 
