@@ -34,7 +34,7 @@ DESIGN CHANGE:
 
    - Earthquake-damaged mountainous/hilly terrain
 
-   - Landslide/debris flow blocking a major road
+   - Landslide/debris flow blocking a major road 
 
    - A partially damaged bridge marked unsafe
 
