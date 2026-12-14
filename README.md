@@ -10,7 +10,7 @@ PROBLEM TITLE:
 
 
 
-PROBLEM SCENARIO:
+PROBLEM SCENARIO: 
 
 Following an earthquake that triggers widespread hillside debris flows combined with overflowing river tributaries, primary arterial highways and rural feeder roads become hazardous. Several bridges suffer structural damage and are unsafe for heavy vehicles, while key intersections are submerged under varying depths of fast-moving water.
 
